@@ -6,7 +6,8 @@
 
 | 文件 | 格式 | 用途 |
 |------|------|------|
-| `rules/community-ban-domain-suffix.list` | 纯域名，每行一个 | 推荐。MagicNet 加载时自动加 `DOMAIN-SUFFIX,` |
+| `rules/community-ban.yaml` | `payload:` + `- DOMAIN-SUFFIX,域名` | **URL 自动更新用**。与官方 community-ban.yaml 同构，CLI 下载后解析 |
+| `rules/community-ban-domain-suffix.list` | 纯域名，每行一个 | 手动放文件用，MagicNet 自动加 `DOMAIN-SUFFIX,` |
 | `rules/community-ban-rules.list` | `DOMAIN-SUFFIX,域名` | Clash 经典格式，备用 |
 | `rules/INFO.md` | 更新时间和统计 | 查看当前规则版本 |
 
@@ -23,7 +24,7 @@
 ```
 MAGICNET_BLOCK_ENABLED=1
 MAGICNET_BLOCK_COMMUNITY_ENABLED=1
-MAGICNET_BLOCK_URL=https://raw.githubusercontent.com/lantianhcgp/magicnet-adblock-rules/main/rules/community-ban-domain-suffix.list
+MAGICNET_BLOCK_URL=https://raw.githubusercontent.com/lantianhcgp/magicnet-adblock-rules/main/rules/community-ban.yaml
 ```
 
 注意：三个变量必须都在，否则整份配置作废用默认值。
