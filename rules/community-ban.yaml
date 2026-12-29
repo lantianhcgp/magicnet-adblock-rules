@@ -888,6 +888,7 @@ payload:
 - DOMAIN-SUFFIX,seafoodclickwaited.com
 - DOMAIN-SUFFIX,sec.umeng.com
 - DOMAIN-SUFFIX,security.browser.miui.com
+- DOMAIN-SUFFIX,seeds-sina.xycdn.com
 - DOMAIN-SUFFIX,seethisinaction.com
 - DOMAIN-SUFFIX,seniorliving.sinairesidences.com
 - DOMAIN-SUFFIX,sensors.cloud.tencent.com
@@ -900,6 +901,7 @@ payload:
 - DOMAIN-SUFFIX,sf3-be-pack.pglstatp-toutiao.com
 - DOMAIN-SUFFIX,sf3-fe-tos.pglstatp-toutiao.com
 - DOMAIN-SUFFIX,sf6-be-pack.pglstatp-toutiao.com
+- DOMAIN-SUFFIX,sf6-fe-tos.pglstatp-toutiao.com
 - DOMAIN-SUFFIX,sh996.dftoutiao.com
 - DOMAIN-SUFFIX,shake.360.cn
 - DOMAIN-SUFFIX,shake.f.360.cn
