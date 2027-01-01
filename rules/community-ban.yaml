@@ -277,6 +277,7 @@ payload:
 - DOMAIN-SUFFIX,cdgfa.ifeng.com
 - DOMAIN-SUFFIX,cdn-sdk-opt.getui.com
 - DOMAIN-SUFFIX,cdn.lu.sogoucdn.com
+- DOMAIN-SUFFIX,ce3e75d5-ipv6.jpush.cn
 - DOMAIN-SUFFIX,ce3e75d5.jpush.cn
 - DOMAIN-SUFFIX,channel.fanxing.kugou.com
 - DOMAIN-SUFFIX,channel.m.163.com
@@ -911,6 +912,7 @@ payload:
 - DOMAIN-SUFFIX,sina.mediav.com
 - DOMAIN-SUFFIX,sina.wrating.com
 - DOMAIN-SUFFIX,sinas.allyes.com
+- DOMAIN-SUFFIX,sis-ipv6.jpush.cn
 - DOMAIN-SUFFIX,sis.jpush.io
 - DOMAIN-SUFFIX,slog.sina.cn
 - DOMAIN-SUFFIX,slog.sina.com.cn
@@ -941,6 +943,7 @@ payload:
 - DOMAIN-SUFFIX,stat.tf.360.cn
 - DOMAIN-SUFFIX,staticadm.leju.sina.com.cn
 - DOMAIN-SUFFIX,statis.push.netease.com
+- DOMAIN-SUFFIX,stats-ipv6.jpush.cn
 - DOMAIN-SUFFIX,stats.guess.tf.360.cn
 - DOMAIN-SUFFIX,stats.jpush.cn
 - DOMAIN-SUFFIX,stnetsdk.appstore.vivo.com.cn
@@ -1040,6 +1043,7 @@ payload:
 - DOMAIN-SUFFIX,us.micardapi.micloud.xiaomi.net.iberostar.com
 - DOMAIN-SUFFIX,us.noteapi.micloud.xiaomi.net.iberostar.com
 - DOMAIN-SUFFIX,us.pdc.micloud.xiaomi.net.iberostar.com
+- DOMAIN-SUFFIX,user.jpush.cn
 - DOMAIN-SUFFIX,utility.baidu.cn
 - DOMAIN-SUFFIX,utiq.mundoxiaomi.com
 - DOMAIN-SUFFIX,utk.baidu.cn
